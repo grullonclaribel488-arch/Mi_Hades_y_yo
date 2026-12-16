@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111110">
+<title>Mi Hades y yo</title>
+<style>
+:root{--bg:#111110;--panel:#1a1917;--cream:#e8dfd0;--muted:#a9a093;--gold:#b8a58a;--line:#39352f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#b8a58a .6px,transparent .6px);background-size:23px 23px;z-index:-1}
+.wrap{width:min(920px,92%);margin:auto}.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 18px;position:relative;overflow:hidden}
+.orbit{position:absolute;width:310px;height:310px;border:1px solid #74695755;border-radius:50%;box-shadow:0 0 80px #b8a58a0d}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #74695744;border-radius:50%;inset:28px}.orbit:after{inset:62px}
+.hero-inner{position:relative;max-width:650px}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(42px,9vw,76px);font-weight:400;line-height:1.05;margin:22px 0 14px}h1 em{font-weight:400;color:var(--gold)}
+.sub{color:var(--muted);font-size:16px;max-width:440px;margin:0 auto 30px}
+button,.button{border:1px solid var(--gold);color:var(--cream);background:transparent;padding:12px 20px;letter-spacing:.08em;text-transform:uppercase;font:11px Arial,sans-serif;cursor:pointer;text-decoration:none;display:inline-block;transition:.25s}
+button:hover,.button:hover{background:var(--gold);color:#171512}
+.scroll{display:block;margin-top:48px;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+section{padding:82px 0;border-top:1px solid var(--line)}.kicker{color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+h2{font-size:clamp(29px,6vw,43px);font-weight:400;line-height:1.15;margin:12px 0 20px}.intro{color:var(--muted);max-width:610px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:30px}.photo{margin:0;background:var(--panel);padding:9px;border:1px solid var(--line)}.photo img{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.82)}.photo figcaption{padding:10px 4px 3px;color:var(--muted);font-size:13px}
+.note{background:var(--panel);border:1px solid var(--line);padding:25px;margin-top:28px;color:#d8cfc1}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.card{border:1px solid var(--line);padding:20px;background:#171614}.card b{display:block;color:var(--gold);font-weight:400;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:14px}
+.reveal{margin-top:25px}.hidden-message{display:none;margin-top:18px;padding:22px;border-left:2px solid var(--gold);background:var(--panel);color:#ddd3c4}.hidden-message.show{display:block;animation:fade .6s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+ .music{display:flex;align-items:center;gap:15px;border:1px solid var(--line);padding:20px;margin-top:25px}.song-link{color:var(--gold);font:11px Arial,sans-serif;text-decoration:none;display:inline-block;margin-top:5px}.video{position:relative;width:100%;aspect-ratio:16/9;margin-top:14px;border:1px solid var(--line);background:#080808}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.disc{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);flex:none}.music small{color:var(--muted);display:block;font:10px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+footer{text-align:center;padding:55px 18px 75px;color:var(--muted);font-size:13px}footer strong{display:block;color:var(--gold);font-size:22px;font-weight:400;margin-bottom:8px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.photo img{height:auto;max-height:420px;object-fit:contain;background:#0d0d0c}.cards{grid-template-columns:1fr}.music{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="orbit"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">Un pequeño universo</div>
+    <h1>Mi <em>Hades</em><br>y yo</h1>
+    <p class="sub">Hay historias que merecen conservarse, incluso en sus detalles más sencillos.</p>
+    <button onclick="document.querySelector('#historia').scrollIntoView({behavior:'smooth'})">Entrar</button>
+    <span class="scroll">Desliza para descubrir · ↓</span>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="historia">
+  <div class="kicker">01 · Nuestra historia</div>
+  <h2>Un montón de momentos<br>que son nuestros.</h2>
+  <p class="intro">No todo tiene que ser extraordinario para convertirse en un recuerdo. A veces basta una salida, una mirada, una fotografía inesperada o una tontería que todavía nos hace sonreír.</p>
+  <div class="grid">
+    <figure class="photo"><img src="fotos/yalvin-en-el-museo.jpg" alt="Yalvin en una exposición"><figcaption>Un momento tuyo, guardado aquí.</figcaption></figure>
+    <figure class="photo"><img src="fotos/recuerdos-juntos.jpg" alt="Collage de recuerdos compartidos"><figcaption>Pequeños fragmentos de nuestra historia.</figcaption></figure>
+    <figure class="photo" style="grid-column:1/-1"><img src="fotos/un-momento-juntos.jpg" alt="Una fotografía juntos"><figcaption>Y una de esas fotos que no necesitan explicación.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">02 · Lo que veo en ti</div>
+  <h2>Más allá de lo que tú mismo ves.</h2>
+  <p class="intro">Quiero que recuerdes que tienes cualidades, capacidades y oportunidades por delante. No tienes que tener toda tu vida resuelta ahora; sigue construyéndote, paso a paso.</p>
+  <div class="cards">
+    <div class="card"><b>Tu capacidad</b><p>Hay cosas que puedes aprender y lograr aunque al principio parezcan difíciles.</p></div>
+    <div class="card"><b>Tu camino</b><p>No te compares. Cada persona tiene su propio ritmo y sus propias batallas.</p></div>
+    <div class="card"><b>Tu valor</b><p>Tu valor no depende de un error, de un mal día ni de la opinión de los demás.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">03 · Para los días difíciles</div>
+  <h2>Lee esto cuando lo necesites.</h2>
+  <p class="intro">No siempre habrá palabras para todo, pero sí quiero dejarte un recordatorio.</p>
+  <button class="reveal" onclick="toggleMessage('m1')">Abrir mensaje</button>
+  <div class="hidden-message" id="m1">Respira. No tienes que resolverlo todo hoy. Descansa si lo necesitas, vuelve a intentarlo cuando estés listo y no olvides todo lo que todavía puedes llegar a ser. Ojalá nunca te falten motivos para seguir adelante.</div>
+</section>
+
+<section>
+  <div class="kicker">04 · Nuestra canción</div>
+  <h2>Una melodía para acompañar esto.</h2>
+  <p class="intro">Elegiste «Constellations», de Jade LeMac. Ahora puedes reproducirla desde aquí mientras recorres este pequeño universo.</p>
+  <div class="music"><div class="disc">✦</div><div><small>La canción que elegiste</small><strong>Constellations · Jade LeMac</strong><br><a class="song-link" href="https://youtu.be/y13-xeaShIo" target="_blank" rel="noopener">Abrir en YouTube ↗</a></div></div>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/y13-xeaShIo?rel=0" title="Jade LeMac - Constellations (Official Music Video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</section>
+
+<section>
+  <div class="kicker">05 · Antes de irte</div>
+  <h2>Una última cosa.</h2>
+  <p class="intro">Este regalo no intenta definir lo que somos ni exigir nada. Es simplemente una forma de decirte que nuestra historia tiene recuerdos que valoro y que deseo que te vaya bien, en lo que venga.</p>
+  <button class="reveal" onclick="toggleMessage('m2')">Descubrir la última nota</button>
+  <div class="hidden-message" id="m2">Sigue creciendo, persigue tus metas y no dejes de descubrir de lo que eres capaz. Que el futuro te encuentre trabajando por la vida que quieres. Con cariño, de mí para ti.</div>
+</section>
+</main>
+<footer><strong>Mi Hades y yo</strong>Hecho con recuerdos, intención y cariño.<br><span style="font-size:11px">Un pequeño universo · 2026</span></footer>
+<script>
+function toggleMessage(id){const el=document.getElementById(id);el.classList.toggle('show');}
+</script>
+</body>
+</html>
